@@ -3,7 +3,7 @@
     "blender-3.6": {
       "command": "python",
       "args": [
-        "d:/blender mcp.i/server/blender_mcp_server.py"
+        "<PATH_TO_REPO>/server/blender_mcp_server.py"
       ],
       "env": {
         "BLENDER_HOST": "127.0.0.1",

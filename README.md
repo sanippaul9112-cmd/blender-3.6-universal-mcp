@@ -42,13 +42,13 @@ Use [`configs/mcp_config.json`](configs/mcp_config.json) as your template. Most 
 
 - **Antigravity**: Add the `blender-3.6` entry from `configs/mcp_config.json` to your MCP config.
 - **Claude Desktop**: `%APPDATA%\Claude\claude_desktop_config.json`
-- **Claude Code**: `.mcp.json` in your project root, or run:
+- **Claude Code**: `.mcp.json` in your project root, or run (replace `<PATH_TO_REPO>` with your extracted/cloned folder path):
   ```powershell
-  claude mcp add blender-3.6 -- python "d:/blender mcp.i/server/blender_mcp_server.py"
+  claude mcp add blender-3.6 -- python "<PATH_TO_REPO>/server/blender_mcp_server.py"
   ```
 - **Codex / OpenCode / FreeBuff / OpenClaw / Hermes**: Register a `stdio` MCP server with:
   - **Command**: `python`
-  - **Args**: `["d:/blender mcp.i/server/blender_mcp_server.py"]`
+  - **Args**: `["<PATH_TO_REPO>/server/blender_mcp_server.py"]`
   - **Env** (optional): `BLENDER_HOST=127.0.0.1`, `BLENDER_PORT=9876`
 
 ## Available MCP Tools
