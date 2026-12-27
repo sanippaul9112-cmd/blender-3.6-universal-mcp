@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "blender-3.6": {
+      "command": "python",
+      "args": [
+        "d:/blender mcp.i/server/blender_mcp_server.py"
+      ],
+      "env": {
+        "BLENDER_HOST": "127.0.0.1",
+        "BLENDER_PORT": "9876",
+        "MCP_CLIENT_NAME": "FreeBuff"
+      }
+    }
+  }
+}
